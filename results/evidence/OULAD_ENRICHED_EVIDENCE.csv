@@ -1,0 +1,15 @@
+block,family,question,policy,n,mean_visibility,answerable,partial,unanswerable,face_note
+visibility,T1,,margin_first,132,0.7755374255374256,,,,
+visibility,T1,,cell_first,132,0.8703012055284783,,,,
+visibility,T2,,margin_first,22,0.9941724941724942,,,,
+visibility,T2,,cell_first,22,0.9976689976689976,,,,
+visibility,T3,,margin_first,88,0.8453055458473415,,,,
+visibility,T3,,cell_first,88,0.9213642953194037,,,,
+question,,AQ1,margin_first,44,,11.0,33.0,0.0,face_invariant
+question,,AQ1,cell_first,44,,11.0,33.0,0.0,face_invariant
+question,,AQ2,margin_first,22,,20.0,2.0,0.0,face_invariant
+question,,AQ2,cell_first,22,,22.0,0.0,0.0,face_invariant
+question,,AQ3,margin_first,132,,60.0,48.0,24.0,variable_faces=1
+question,,AQ3,cell_first,132,,60.0,48.0,24.0,face_invariant
+question,,AQ4,margin_first,22,,9.0,13.0,0.0,face_invariant
+question,,AQ4,cell_first,22,,9.0,13.0,0.0,face_invariant

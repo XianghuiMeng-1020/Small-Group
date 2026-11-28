@@ -1,0 +1,9 @@
+question,policy,ANSWERABLE,PARTIALLY ANSWERABLE,UNANSWERABLE
+AQ1,cell_first,11,33,0
+AQ1,margin_first,11,33,0
+AQ2,cell_first,22,0,0
+AQ2,margin_first,20,2,0
+AQ3,cell_first,60,48,24
+AQ3,margin_first,60,48,24
+AQ4,cell_first,9,13,0
+AQ4,margin_first,9,13,0

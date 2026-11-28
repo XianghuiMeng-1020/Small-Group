@@ -1,0 +1,20 @@
+dataset,subset,n_series,mean_delta_R,median_delta_R,q1_delta_R,q3_delta_R,prop_delta_R_eq_0,prop_delta_R_gt_0,note
+ASSISTments2012_2013,k10_grain1_paired_series,4492,0.0896730894246209,0.0,0.0,0.125,0.5365093499554764,0.4634906500445236,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,k10_grain1_same_selected_label,4224,0.0726098635720585,0.0,0.0,0.10000000000000005,0.5705492424242424,0.42945075757575757,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,k10_grain1_ANSWERABLE_to_ANSWERABLE,305,0.0,0.0,0.0,0.0,1.0,0.0,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,k10_grain1_PARTIAL_to_PARTIAL,3308,0.06802581269761178,0.0,0.0,0.11111111111111105,0.5039298669891172,0.4960701330108827,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,k10_grain1_UNANSWERABLE_to_UNANSWERABLE,611,0.13367377303547517,0.0,0.0,0.5,0.7168576104746317,0.28314238952536824,Secondary post-hoc diagnostic added after inspection of the primary results.
+KDD2015,k10_grain1_paired_series,273,0.007326007326007328,0.0,0.0,0.0,0.9706959706959707,0.029304029304029304,Secondary post-hoc diagnostic added after inspection of the primary results.
+KDD2015,k10_grain1_same_selected_label,271,0.004428044280442807,0.0,0.0,0.0,0.977859778597786,0.02214022140221402,Secondary post-hoc diagnostic added after inspection of the primary results.
+KDD2015,k10_grain1_ANSWERABLE_to_ANSWERABLE,265,0.0,0.0,0.0,0.0,1.0,0.0,Secondary post-hoc diagnostic added after inspection of the primary results.
+KDD2015,k10_grain1_PARTIAL_to_PARTIAL,6,0.2000000000000001,0.20000000000000007,0.20000000000000007,0.20000000000000007,0.0,1.0,Secondary post-hoc diagnostic added after inspection of the primary results.
+KDD2015,k10_grain1_UNANSWERABLE_to_UNANSWERABLE,0,,,,,,,Secondary post-hoc diagnostic added after inspection of the primary results.
+OULAD,k10_grain1_paired_series,128,0.018185354860567715,0.0,0.0,0.0,0.7578125,0.2421875,Secondary post-hoc diagnostic added after inspection of the primary results. Solved OULAD pairs only; not a 22-presentation mean.
+OULAD,k10_grain1_same_selected_label,121,0.013961823897089875,0.0,0.0,0.0,0.8016528925619835,0.19834710743801653,Secondary post-hoc diagnostic added after inspection of the primary results. Solved OULAD pairs only; not a 22-presentation mean.
+OULAD,k10_grain1_ANSWERABLE_to_ANSWERABLE,38,0.0,0.0,0.0,0.0,1.0,0.0,Secondary post-hoc diagnostic added after inspection of the primary results. Solved OULAD pairs only; not a 22-presentation mean.
+OULAD,k10_grain1_PARTIAL_to_PARTIAL,83,0.020353984235516563,0.0,0.0,0.02564102564102566,0.7108433734939759,0.2891566265060241,Secondary post-hoc diagnostic added after inspection of the primary results. Solved OULAD pairs only; not a 22-presentation mean.
+OULAD,k10_grain1_UNANSWERABLE_to_UNANSWERABLE,0,,,,,,,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,k10_grain1_substantial_gap_same_selected_label,2052,0.12384292879443029,0.07362240289069555,0.0,0.20000000000000007,0.40692007797270957,0.5930799220272904,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,substantial_gap_same_label_ANSWERABLE_to_ANSWERABLE,66,0.0,0.0,0.0,0.0,1.0,0.0,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,substantial_gap_same_label_PARTIAL_to_PARTIAL,1734,0.10353793586808645,0.0769230769230769,0.0,0.18181818181818182,0.38696655132641294,0.6130334486735871,Secondary post-hoc diagnostic added after inspection of the primary results.
+ASSISTments2012_2013,substantial_gap_same_label_UNANSWERABLE_to_UNANSWERABLE,252,0.295995670995671,0.5,0.0,0.5,0.3888888888888889,0.6111111111111112,Secondary post-hoc diagnostic added after inspection of the primary results.
